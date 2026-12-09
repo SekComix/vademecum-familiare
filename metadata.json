@@ -1,0 +1,6 @@
+{
+  "name": "Faldone della Memoria e Disposizioni",
+  "description": "Applicazione a libro dinamico con indice per documenti, memorie, lasciti, banche, investimenti e copertina per faldone cartaceo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
